@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Shake",
+    "slug": "shake",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./src/assets/brand/icon.png",
+    "splash": {
+      "image": "./src/assets/onboarding/handshake.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "ios": {
+      "bundleIdentifier": "com.creativelabs.shake",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Shake uses your local network to find friends nearby.",
+        "NSNearbyInteractionUsageDescription": "Shake measures how close nearby friends are so the closest show first.",
+        "NSBonjourServices": ["_shake._tcp"]
+      }
+    },
+    "android": {
+      "package": "com.creativelabs.shake"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-calendar",
+        {
+          "remindersPermission": "Shake adds your upcoming shakes to Reminders so you don't forget them.",
+          "calendarPermission": "Shake adds a shake's deadline to your calendar when you ask it to."
+        }
+      ]
+    ]
+  }
+}

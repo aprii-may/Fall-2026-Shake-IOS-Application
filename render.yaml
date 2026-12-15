@@ -1,0 +1,16 @@
+# Render Blueprint for the Express backend. Secrets are set in the Render dashboard.
+services:
+  - type: web
+    name: shake-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
